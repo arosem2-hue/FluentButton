@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36616.10 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FluentButton", "FluentButton\FluentButton.csproj", "{1097D453-DBC1-482F-84B7-6B31CEAD50B3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FluentButton2", "FluentButton2\FluentButton2.csproj", "{17ABC462-D19A-43E7-97B9-FDA450760CA3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1097D453-DBC1-482F-84B7-6B31CEAD50B3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1097D453-DBC1-482F-84B7-6B31CEAD50B3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1097D453-DBC1-482F-84B7-6B31CEAD50B3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1097D453-DBC1-482F-84B7-6B31CEAD50B3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{17ABC462-D19A-43E7-97B9-FDA450760CA3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{17ABC462-D19A-43E7-97B9-FDA450760CA3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{17ABC462-D19A-43E7-97B9-FDA450760CA3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{17ABC462-D19A-43E7-97B9-FDA450760CA3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5F4A86A7-E66F-4D38-9B9A-FB94CC9B1001}
+	EndGlobalSection
+EndGlobal
